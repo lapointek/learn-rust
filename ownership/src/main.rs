@@ -52,17 +52,32 @@ fn main() {
     // add_fries(burger);
     /*     let cake = bake_cake();
     println!("I now have a {cake} cake") */
-    let mut current_meal = String::new();
-    add_flour(current_meal);
-    add_sugar();
+    // let mut current_meal = String::new();
+    // add_flour(current_meal);
+    // add_sugar();
+
+    let is_concert = true;
+    let is_event = is_concert;
+    println!("{is_concert}");
+    println!("{is_event}");
+
+    let sushi = String::from("Salmon");
+    let dinner = sushi;
+    // println!("{sushi} {dinner}");
+    eat_meal(dinner);
 }
 
-fn add_flour(mut meal: String) {
-    meal.push_str("Add flour");
+fn eat_meal(mut meal: String) -> String {
+    meal.clear();
     meal
 }
 
-fn add_sugar() {}
+// fn add_flour(mut meal: String) {
+//     meal.push_str("Add flour");
+//     meal
+// }
+
+// fn add_sugar() {}
 
 // fn print_my_value(value: String) {
 //     println!("Your value is {value}");
